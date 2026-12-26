@@ -63,7 +63,7 @@ function Home() {
 
       {/* INTRODUCCIÓN */}
       <section className="intro section-padding">
-        <div className="intro-label">01 / NUESTRA ESENCIA</div>
+        <div className="intro-label">NUESTRA ESENCIA</div>
 
         <div className="intro-content">
           <div>
@@ -93,7 +93,7 @@ function Home() {
       <section className="specialties section-padding">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">02 / NUESTRA SELECCIÓN</span>
+            <span className="eyebrow">NUESTRA SELECCIÓN</span>
             <h2>LOS PROTAGONISTAS<br /><em>DE LA PARRILLA.</em></h2>
           </div>
 
@@ -109,7 +109,7 @@ function Home() {
               alt="Corte de carne a la parrilla"
             />
             <div className="food-info">
-              <span>01 / EL FAVORITO</span>
+              <span>EL FAVORITO</span>
               <h3>STEAKHOUSE</h3>
               <p>El sabor auténtico de la parrilla.</p>
             </div>
@@ -121,7 +121,7 @@ function Home() {
               alt="Carne asada"
             />
             <div className="food-info">
-              <span>02 / PARA DISFRUTAR</span>
+              <span>PARA DISFRUTAR</span>
               <h3>CORTES PREMIUM</h3>
               <p>Calidad en cada bocado.</p>
             </div>
@@ -133,7 +133,7 @@ function Home() {
               alt="Hamburguesa"
             />
             <div className="food-info">
-              <span>03 / UN CLÁSICO</span>
+              <span>UN CLÁSICO</span>
               <h3>HAMBURGUESAS</h3>
               <p>Una experiencia a otro nivel.</p>
             </div>
@@ -146,7 +146,7 @@ function Home() {
         <div className="experience-image" />
 
         <div className="experience-content">
-          <span className="eyebrow">03 / LA EXPERIENCIA TORO</span>
+          <span className="eyebrow">LA EXPERIENCIA TORO</span>
           <h2>
             NO SOLO
             <br />

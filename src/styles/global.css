@@ -1,3 +1,4 @@
+
 @import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap");
 
 :root {
@@ -26,6 +27,13 @@ body {
   min-width: 320px;
 }
 
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  text-align: left;
+}
+
 a {
   text-decoration: none;
   color: inherit;
@@ -40,6 +48,8 @@ img {
   display: block;
   object-fit: cover;
 }
+
+/* NAVBAR */
 
 .navbar {
   height: 88px;
@@ -114,37 +124,7 @@ img {
   border: none;
 }
 
-/* HERO */
-
-.hero {
-  min-height: 680px;
-  height: calc(100vh - 88px);
-  max-height: 900px;
-  background: url("https://images.unsplash.com/photo-1544025162-d76694265947?w=2000")
-    center 52% / cover no-repeat;
-  position: relative;
-  color: white;
-  display: flex;
-  align-items: center;
-  padding: 0 10%;
-}
-
-.hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(15, 13, 12, 0.93) 0%,
-    rgba(15, 13, 12, 0.75) 48%,
-    rgba(15, 13, 12, 0.18) 100%
-  );
-}
-
-.hero-content {
-  position: relative;
-  max-width: 850px;
-  z-index: 1;
-}
+/* SHARED BRAND ELEMENTS */
 
 .eyebrow {
   display: inline-flex;
@@ -163,43 +143,12 @@ img {
   background: var(--red);
 }
 
-.hero h1,
-.intro h2,
-.section-heading h2,
-.experience h2,
-.reservation h2 {
-  font-family: "Barlow Condensed", sans-serif;
-  font-size: clamp(55px, 7.5vw, 105px);
-  font-weight: 900;
-  line-height: 0.91;
-  letter-spacing: -2px;
-}
-
-.hero h1 > span {
+.eyebrow.dark {
   color: var(--red);
 }
 
-.hero h1 em,
-.section-heading h2 em,
-.experience h2 em,
-.reservation h2 em {
-  color: var(--gold);
-  font-style: normal;
-}
-
-.hero p {
-  max-width: 440px;
-  color: #d4d0ca;
-  line-height: 1.8;
-  font-size: 14px;
-  margin-top: 30px;
-}
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-  margin-top: 35px;
+.section-padding {
+  padding: 110px 10%;
 }
 
 .btn-primary,
@@ -236,6 +185,95 @@ img {
   color: var(--black);
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--red);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.text-link.light {
+  color: var(--gold);
+}
+
+/* HOME HERO */
+
+.hero {
+  min-height: 680px;
+  height: calc(100vh - 88px);
+  max-height: 900px;
+  background: url("https://images.unsplash.com/photo-1544025162-d76694265947?w=2000")
+    center 52% / cover no-repeat;
+  position: relative;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(15, 13, 12, 0.93) 0%,
+    rgba(15, 13, 12, 0.75) 48%,
+    rgba(15, 13, 12, 0.18) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  max-width: 850px;
+  z-index: 1;
+}
+
+.hero h1,
+.intro h2,
+.section-heading h2,
+.experience h2,
+.reservation h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(55px, 7.5vw, 105px);
+  font-weight: 900;
+  line-height: 0.91;
+  letter-spacing: -2px;
+}
+
+.hero h1 {
+  margin: 0;
+}
+
+.hero h1 > span {
+  color: var(--red);
+}
+
+.hero h1 em,
+.section-heading h2 em,
+.experience h2 em,
+.reservation h2 em {
+  color: var(--gold);
+  font-style: normal;
+}
+
+.hero p {
+  max-width: 440px;
+  color: #d4d0ca;
+  line-height: 1.8;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
 .hero-bottom {
   position: absolute;
   bottom: 30px;
@@ -258,11 +296,7 @@ img {
   letter-spacing: 3px;
 }
 
-/* INTRO */
-
-.section-padding {
-  padding: 110px 10%;
-}
+/* HOME INTRO */
 
 .intro-label {
   font-size: 10px;
@@ -277,10 +311,6 @@ img {
   grid-template-columns: 1.2fr 0.8fr;
   align-items: end;
   gap: 60px;
-}
-
-.eyebrow.dark {
-  color: #9b2925;
 }
 
 .intro h2 {
@@ -298,17 +328,7 @@ img {
   margin-bottom: 30px;
 }
 
-.text-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  color: #a72a26;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 1px;
-}
-
-/* SPECIALTIES */
+/* HOME SPECIALTIES */
 
 .specialties {
   background: #191715;
@@ -325,11 +345,6 @@ img {
 
 .section-heading h2 {
   font-size: clamp(48px, 6vw, 75px);
-}
-
-.text-link.light {
-  color: var(--gold);
-  margin-bottom: 8px;
 }
 
 .food-grid {
@@ -386,7 +401,7 @@ img {
   font-size: 12px;
 }
 
-/* EXPERIENCE */
+/* HOME EXPERIENCE */
 
 .experience {
   display: grid;
@@ -396,7 +411,7 @@ img {
 
 .experience-image {
   min-height: 620px;
-  background: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200")
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0H2Soxy4DJslmLJ-PHEXVoFRjGHzO0Uk7aOvi6mCk4xAEIM0OFu6fxqf2&s=10")
     center / cover;
 }
 
@@ -424,7 +439,7 @@ img {
   margin: 30px 0;
 }
 
-/* VALUES */
+/* HOME VALUES */
 
 .values {
   display: grid;
@@ -452,7 +467,7 @@ img {
   line-height: 1.7;
 }
 
-/* RESERVATION */
+/* HOME RESERVATION */
 
 .reservation {
   background:
@@ -469,6 +484,412 @@ img {
 
 .reservation h2 {
   font-size: clamp(55px, 7vw, 90px);
+}
+
+/* INNER PAGE */
+
+.inner-page {
+  min-height: 75vh;
+  padding: 150px 10%;
+  background: #191715;
+  color: white;
+}
+
+.inner-page h1 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(65px, 9vw, 110px);
+  margin-bottom: 25px;
+}
+
+.inner-page h1 em {
+  color: var(--gold);
+  font-style: normal;
+}
+
+.inner-page p {
+  color: #bbb;
+  margin-bottom: 35px;
+}
+
+/* LOCATIONS HERO */
+
+.locations-hero {
+  min-height: 0;
+  height: 560px;
+  max-height: 680px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 65px 10%;
+  color: white;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(18, 16, 14, 0.94) 0%,
+      rgba(18, 16, 14, 0.78) 48%,
+      rgba(18, 16, 14, 0.18) 100%
+    ),
+    url("/images/locations/hero.jpg") center 50% / cover no-repeat;
+}
+
+.locations-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(15, 13, 12, 0.4),
+    transparent 40%
+  );
+}
+
+.locations-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 850px;
+}
+
+.locations-hero h1 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(58px, 6.5vw, 88px);
+  font-weight: 900;
+  line-height: 0.91;
+  letter-spacing: -2px;
+  color: white;
+  margin: 0;
+}
+
+.locations-hero h1 em {
+  color: var(--gold);
+  font-style: normal;
+}
+
+.locations-hero-content > p {
+  max-width: 450px;
+  color: #d4d0ca;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+/* LOCATIONS INTRO */
+
+.locations-intro {
+  background: var(--cream);
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.locations-intro .intro-label {
+  margin-bottom: 30px;
+}
+
+.locations-intro .intro-content {
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 9%;
+}
+
+.locations-intro h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(46px, 5.2vw, 70px);
+  line-height: 0.95;
+  letter-spacing: -1.5px;
+  font-weight: 900;
+  color: var(--black);
+  margin: 0;
+}
+
+.locations-intro h2 span {
+  color: var(--red);
+}
+
+.locations-intro .intro-description p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #716b63;
+  margin-bottom: 20px;
+}
+
+/* LOCATIONS GALLERY */
+
+.locations-gallery {
+  background: var(--black);
+  color: white;
+  padding-top: 65px;
+  padding-bottom: 70px;
+}
+
+.locations-gallery .section-heading {
+  align-items: end;
+  margin-bottom: 30px;
+}
+
+.locations-gallery .section-heading h2 {
+  color: white;
+  font-size: clamp(45px, 5.2vw, 68px);
+  line-height: 0.95;
+  margin: 0;
+}
+
+.locations-gallery .section-heading h2 em {
+  color: var(--gold);
+}
+
+.locations-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 310px;
+  gap: 18px;
+}
+
+.locations-card {
+  position: relative;
+  overflow: hidden;
+  background: #292521;
+  min-width: 0;
+  height: 310px;
+}
+
+.locations-card:first-child {
+  grid-row: auto;
+}
+
+.locations-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s;
+}
+
+.locations-card:hover img {
+  transform: scale(1.06);
+}
+
+.locations-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    transparent 30%,
+    rgba(0, 0, 0, 0.82) 100%
+  );
+}
+
+.locations-card-info {
+  position: absolute;
+  z-index: 2;
+  left: 22px;
+  right: 20px;
+  bottom: 22px;
+}
+
+.locations-card-info span {
+  color: var(--gold);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.locations-card-info h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(21px, 2vw, 30px);
+  line-height: 1;
+  color: white;
+  margin-top: 9px;
+}
+
+/* LOCATIONS EXPERIENCE */
+
+.locations-experience {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #e9e2d7;
+  min-height: 450px;
+}
+
+.locations-experience-image {
+  min-height: 450px;
+  background:
+    url("/images/locations/interior.jpg") center / cover no-repeat;
+}
+
+.locations-experience-content {
+  padding: 60px 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.locations-experience-content h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(48px, 5vw, 68px);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -1.5px;
+  color: var(--black);
+}
+
+.locations-experience-content h2 em {
+  color: var(--red);
+  font-style: normal;
+}
+
+.locations-experience-content p {
+  max-width: 420px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #696158;
+  margin: 20px 0 25px;
+}
+
+/* LOCATIONS VALUES */
+
+.locations-values {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  background: var(--cream);
+  text-align: center;
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.locations-values .value-item svg {
+  color: var(--red);
+  width: 28px;
+  height: 28px;
+  margin: 0 auto 14px;
+}
+
+.locations-values .value-item h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 22px;
+  color: var(--black);
+  margin-bottom: 8px;
+}
+
+.locations-values .value-item p {
+  color: #81796f;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* LOCATIONS CONTACT */
+
+.locations-contact {
+  background: #e9e2d7;
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.locations-contact .section-heading {
+  margin-bottom: 30px;
+}
+
+.locations-contact .section-heading h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(46px, 5.2vw, 68px);
+  font-weight: 900;
+  line-height: 0.95;
+  color: var(--black);
+}
+
+.locations-contact .section-heading h2 em {
+  color: var(--red);
+  font-style: normal;
+}
+
+.locations-contact-grid {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 40px;
+  align-items: stretch;
+}
+
+.locations-contact-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.locations-contact-details > svg {
+  width: 32px;
+  height: 32px;
+  color: var(--red);
+  margin-bottom: 18px;
+}
+
+.locations-contact-details h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 28px;
+  color: var(--black);
+  margin-bottom: 12px;
+}
+
+.locations-contact-details p {
+  color: #716b63;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.locations-map {
+  height: 340px;
+  overflow: hidden;
+  background: #d5cec2;
+}
+
+.locations-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(100%);
+}
+
+/* LOCATIONS FINAL CTA */
+
+.locations-final {
+  min-height: 390px;
+  padding: 65px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  color: white;
+  background:
+    linear-gradient(
+      rgba(20, 17, 15, 0.88),
+      rgba(20, 17, 15, 0.88)
+    ),
+    url("/images/locations/parrilla.jpg") center / cover no-repeat;
+}
+
+.locations-final-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+}
+
+.locations-final-content h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(48px, 6vw, 78px);
+  line-height: 0.93;
+  font-weight: 900;
+  color: white;
+}
+
+.locations-final-content h2 em {
+  color: var(--gold);
+  font-style: normal;
+}
+
+.locations-final-content .btn-primary {
+  margin-top: 25px;
 }
 
 /* FOOTER */
@@ -491,6 +912,16 @@ img {
   font-size: 12px;
   line-height: 1.8;
   max-width: 320px;
+}
+
+.footer h3 {
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.footer a:hover {
+  color: var(--gold);
 }
 
 .footer-bottom {
@@ -524,6 +955,56 @@ img {
 
   .experience-content {
     padding: 65px 8%;
+  }
+
+  .locations-hero {
+    height: 500px;
+    padding: 60px 7%;
+  }
+
+  .locations-intro {
+    padding: 55px 6%;
+  }
+
+  .locations-intro .intro-content {
+    gap: 35px;
+  }
+
+  .locations-gallery {
+    padding: 55px 6%;
+  }
+
+  .locations-gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 260px;
+  }
+
+  .locations-card {
+    height: 260px;
+  }
+
+  .locations-experience {
+    min-height: 400px;
+  }
+
+  .locations-experience-image {
+    min-height: 400px;
+  }
+
+  .locations-experience-content {
+    padding: 50px 8%;
+  }
+
+  .locations-contact {
+    padding: 55px 6%;
+  }
+
+  .locations-contact-grid {
+    gap: 30px;
+  }
+
+  .locations-map {
+    height: 320px;
   }
 }
 
@@ -636,37 +1117,179 @@ img {
   .footer-bottom {
     flex-direction: column;
   }
+
+  /* LOCATIONS MOBILE */
+
+  .locations-hero {
+    min-height: 0;
+    height: 470px;
+    padding: 50px 7%;
+    background-position: 60% center;
+  }
+
+  .locations-hero h1 {
+    font-size: clamp(48px, 11vw, 65px);
+  }
+
+  .locations-hero-content > p {
+    font-size: 13px;
+    max-width: 340px;
+    margin-top: 16px;
+  }
+
+  .locations-hero .eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .locations-hero .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 22px;
+    gap: 12px;
+  }
+
+  .locations-hero .btn-primary,
+  .locations-hero .btn-outline {
+    min-height: 46px;
+  }
+
+  .locations-intro {
+    padding: 48px 7%;
+  }
+
+  .locations-intro .intro-label {
+    margin-bottom: 25px;
+  }
+
+  .locations-intro .intro-content {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .locations-intro h2 {
+    font-size: clamp(43px, 10vw, 58px);
+  }
+
+  .locations-intro .intro-description p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .locations-gallery {
+    padding: 48px 7%;
+  }
+
+  .locations-gallery .section-heading {
+    margin-bottom: 25px;
+  }
+
+  .locations-gallery .section-heading h2 {
+    font-size: clamp(40px, 9vw, 56px);
+  }
+
+  .locations-gallery-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 230px);
+    gap: 13px;
+  }
+
+  .locations-card {
+    height: 230px;
+  }
+
+  .locations-card:first-child {
+    grid-row: auto;
+  }
+
+  .locations-card-info {
+    left: 20px;
+    bottom: 20px;
+  }
+
+  .locations-experience {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .locations-experience-image {
+    min-height: 260px;
+  }
+
+  .locations-experience-content {
+    padding: 48px 7%;
+  }
+
+  .locations-experience-content h2 {
+    font-size: 55px;
+  }
+
+  .locations-experience-content p {
+    margin: 16px 0 22px;
+  }
+
+  .locations-values {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 48px 7%;
+    gap: 32px 15px;
+  }
+
+  .locations-values .value-item svg {
+    margin-bottom: 12px;
+  }
+
+  .locations-contact {
+    padding: 48px 7%;
+  }
+
+  .locations-contact .section-heading {
+    margin-bottom: 25px;
+  }
+
+  .locations-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .locations-contact-details h3 {
+    font-size: 26px;
+  }
+
+  .locations-map {
+    height: 260px;
+  }
+
+  .locations-final {
+    min-height: 340px;
+    padding: 50px 7%;
+  }
+
+  .locations-final-content h2 {
+    font-size: clamp(43px, 10vw, 60px);
+  }
+
+  .locations-final-content .btn-primary {
+    margin-top: 22px;
+  }
 }
 
-.inner-page {
-  min-height: 75vh;
-  padding: 150px 10%;
-  background: #191715;
-  color: white;
-}
+@media (max-width: 380px) {
+  .locations-values {
+    grid-template-columns: 1fr 1fr;
+  }
 
-.inner-page h1 {
-  font-family: "Barlow Condensed", sans-serif;
-  font-size: clamp(65px, 9vw, 110px);
-  margin-bottom: 25px;
-}
+  .locations-hero {
+    height: 450px;
+  }
 
-.inner-page h1 em {
-  color: var(--gold);
-  font-style: normal;
-}
+  .locations-hero h1 {
+    font-size: 46px;
+  }
 
-.inner-page p {
-  color: #bbb;
-  margin-bottom: 35px;
-}
+  .locations-gallery-grid {
+    grid-template-rows: repeat(3, 210px);
+  }
 
-.footer h3 {
-  font-size: 12px;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
-}
-
-.footer a:hover {
-  color: var(--gold);
+  .locations-card {
+    height: 210px;
+  }
 }
